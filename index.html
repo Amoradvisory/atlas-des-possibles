@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr" data-theme="sombre">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10172b"><meta name="description" content="Explore les 51 notes de l’instantané Notion d’Amor dans un atlas en trois dimensions, puis lis-les hors connexion.">
+<meta property="og:title" content="Atlas des possibles"><meta property="og:description" content="Ton catalogue Notion, une sphère de savoir à explorer."><meta property="og:image" content="./partage.png">
+<meta name="robots" content="noindex,follow">
+<title>Atlas des possibles — Catalogue Notion</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+ <a class="brand" href="#carte/centre" aria-label="Atlas des possibles, accueil"><img src="./icon.svg" alt="" width="42" height="42"><span><strong>Atlas des possibles</strong><small>MON CATALOGUE NOTION</small></span></a>
+ <div class="header-actions"><button class="icon-btn" id="theme" type="button" aria-label="Passer au thème clair" title="Changer de thème"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><button class="icon-btn" id="install" type="button" aria-label="Installer l’application" title="Installer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div>
+</header>
+<main id="contenu" tabindex="-1">
+<section id="explorer" class="explorer" aria-label="Exploration du catalogue">
+ <div class="intro"><div class="eyebrow"><span class="tiny-star">✦</span> ATLAS PERSONNEL <span class="slash">/</span> INSTANTANÉ</div><h1>Un univers de <em>possibles.</em></h1><p class="subtitle">Ce que je peux faire dans Notion, à portée de geste.</p></div>
+ <div class="toolbar"><div class="search-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Rechercher une note…" aria-label="Rechercher par titre" autocomplete="off"><button id="clear" class="clear" aria-label="Effacer la recherche" hidden>×</button></div><div class="segmented" aria-label="Mode d’exploration"><button id="map-tab" type="button" aria-pressed="true" aria-controls="map-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>Sphère</span></button><button id="list-tab" type="button" aria-pressed="false" aria-controls="list-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h14"/></svg><span>Liste</span></button></div></div>
+ <div id="search-results" class="results" hidden aria-label="Résultats de recherche"></div>
+ <div id="map-panel" class="map-panel">
+  <div class="stage">
+    <div class="stage-top"><div><span class="stage-kicker">CARTE CÉLESTE</span><strong id="count">51 notes · 6 familles</strong></div><div class="stage-actions"><button id="pause" class="stage-btn" aria-label="Mettre la rotation en pause" title="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg></button><button id="reset" class="stage-btn" aria-label="Recentrer la sphère" title="Recentrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg></button></div></div>
+    <canvas id="sphere" tabindex="0" role="img" aria-label="Sphère des 51 notes, manipulable avec les flèches du clavier. Utilisez aussi la liste par famille pour naviguer dans toutes les notes."></canvas>
+    <div id="map-fallback" class="map-fallback" hidden><img src="./carte.svg" alt="Carte des six familles autour du noyau doré"><p>La carte interactive n’est pas disponible. Toutes les notes restent accessibles dans la liste.</p><button class="soft-btn" id="fallback-list">Ouvrir la liste</button></div>
+    <div class="stage-bottom"><span>Glisser pour tourner · Pincer pour zoomer</span><div class="zoom"><button id="zoom-out" aria-label="Dézoomer">−</button><button id="zoom-in" aria-label="Zoomer">+</button></div></div>
+    <div class="stage-caption" id="stage-caption">Les traits représentent les liens réels du coffre.</div>
+  </div>
+  <div class="selection" id="selection" aria-live="polite">
+   <div class="selection-head"><span class="selection-dot" id="selection-dot"></span><span class="eyebrow" id="selection-family">NOYAU</span><span class="tag" id="selection-kind">NOTE CENTRALE</span></div>
+   <h2 id="selected-title">Ce que je peux faire dans Notion</h2><p id="selection-info">Le catalogue source, relié aux 50 notes.</p>
+   <button id="read-note" class="primary-btn">Lire la note <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c4-1 6 0 8 2 2-2 4-3 8-2v14c-4-1-6 0-8 2-2-2-4-3-8-2ZM12 7v14"/></svg></button>
+  </div>
+  <div class="legend"><div class="legend-head"><span class="eyebrow">LES SIX CONSTELLATIONS</span><button id="clear-filter" class="text-btn" hidden>Tout afficher</button></div><div id="families" class="family-grid" aria-label="Filtrer par famille"></div></div>
+ </div>
+ <section id="list-panel" aria-label="Notes par famille" hidden><div id="list-container"></div></section>
+ <div class="offline-info" id="status" role="status">Préparation de l’instantané hors connexion…</div>
+</section>
+<section id="reader" hidden class="reader" aria-label="Lecture d’une note">
+ <nav class="crumb"><button id="back-map" class="text-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg> Retour à la sphère</button><span id="reader-meta"></span></nav>
+ <div class="reader-header"><span class="eyebrow" id="reader-family"></span><h1 id="reader-title"></h1><div id="reader-counts" class="reader-counts"></div></div>
+ <article id="markdown" class="markdown"></article>
+ <section class="linked"><div class="eyebrow">CONTINUER L’EXPLORATION</div><h2>Notes reliées</h2><p id="other-links"></p><div id="linked-list"></div></section>
+</section>
+<noscript><div class="error"><h2>La sphère a besoin de JavaScript.</h2><p><a href="./catalogue.html">Ouvrir les 51 notes en version textuelle.</a></p></div></noscript>
+<section id="error" class="error" hidden><h1>Une étoile s’est éteinte.</h1><p>Impossible de charger l’instantané. Réessaie avec une connexion, puis laisse l’application préparer sa copie hors connexion.</p><button class="primary-btn" id="retry">Réessayer</button></section>
+</main>
+<div id="quick-read" class="quick-read" hidden><span id="quick-title"></span><button id="quick-button" class="primary-btn">Lire la note</button></div>
+<footer><span>ATLAS DES POSSIBLES</span><span>Instantané du 2 décembre 2026 · v1.0</span></footer>
+<dialog id="install-dialog"><div class="dialog-inner"><div class="eyebrow">GARDER LE CATALOGUE À PORTÉE DE MAIN</div><h2>Installer l’Atlas</h2><p>Sur ton Redmi, ouvre cette adresse dans Chrome. Ouvre le menu ⋮ et choisis « Ajouter à l’écran d’accueil » ou « Installer l’application ».</p><p>Attends que « Prêt hors connexion » s’affiche avant de couper le réseau. L’instantané ne se synchronise pas avec Obsidian.</p><button class="primary-btn" id="close-install">Compris</button></div></dialog>
+</body></html>

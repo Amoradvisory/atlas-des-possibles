@@ -1,0 +1,704 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-02",
+  "centre": "centre",
+  "familles": [
+    {
+      "id": "pages",
+      "nom": "Pages et contenu",
+      "couleur": "#78DCCB"
+    },
+    {
+      "id": "bases",
+      "nom": "Bases de données",
+      "couleur": "#84B4FF"
+    },
+    {
+      "id": "vues",
+      "nom": "Vues",
+      "couleur": "#C2A8FF"
+    },
+    {
+      "id": "recherche",
+      "nom": "Recherche et lecture",
+      "couleur": "#FFC684"
+    },
+    {
+      "id": "fichiers",
+      "nom": "Commentaires et fichiers",
+      "couleur": "#F69EA9"
+    },
+    {
+      "id": "lab",
+      "nom": "Laboratoire",
+      "couleur": "#D3DF8E"
+    }
+  ],
+  "notes": [
+    {
+      "id": "centre",
+      "titre": "Ce que je peux faire dans Notion",
+      "famille": "noyau",
+      "texte": "# Catalogue exhaustif des capacités\n\n> **43 démonstrations distinctes**, chacune dans sa propre sous-page. Les pages numérotées permettent de vérifier visuellement les actions disponibles et leurs conditions.\n\n## Mode d’emploi\n\nOuvre une sous-page pour voir la capacité, son usage et, lorsque possible, une preuve interactive directement dans Notion.\n\n---\n\n# Laboratoire Notion — 18 juillet 2026\n\n> **Mission :** démontrer, dans une seule page, plusieurs capacités concrètes de création, structuration, suivi et export.\n\n## Tableau de bord\n\n- **Statut du test :** En cours\n- **Date :** 18 juillet 2026\n- **Principe :** tout ce qui est créé ici est expérimental, non destructif et réutilisable.\n\n## Ce que contient ce laboratoire\n\n1. Une base de données structurée et remplie\n2. Plusieurs vues de la même base\n3. Des sous-pages avec des formats différents\n4. Un fichier téléchargeable\n5. Une identité visuelle avec icône et bannière\n6. Un commentaire de traçabilité\n\n> [!note]- Comment lire cette page\n> Utilise la table pour filtrer les démonstrations, ouvre les sous-pages pour voir des structures éditoriales différentes, puis télécharge le fichier joint pour tester l'export.\n\n[Table d’expérimentation](#carte/l4)\n\n[Guide du laboratoire](#carte/l1)\n\n[Galerie d’idées](#carte/l3)\n\n[Journal technique](#carte/l2)\n\n## Fichiers et artefacts téléchargeables\n\n### Documents\n\n[README-18-juillet.md](#carte/l5)\n\ndonnees-test-18-juillet.csv *(hors instantané)*\n\nmanifeste-18-juillet.json *(hors instantané)*\n\nnotes-18-juillet.txt *(hors instantané)*\n\nguide-18-juillet.yaml *(hors instantané)*\n\ncalendrier-test.ics *(hors instantané)*\n\nschema-test.tsv *(hors instantané)*\n\nindex-18-juillet.xml *(hors instantané)*\n\n### Mini-dashboard HTML intégré\n\n*Intégration originale non incluse dans cet instantané.*\n\n## Conclusion du test\n\nLa page combine désormais contenu éditorial, identité visuelle, base de données, vues, entrées renseignées, sous-pages, commentaires et fichiers multi-formats.\n\n[01 — Je peux créer une page](#carte/n01)\n\n[02 — Je peux créer une sous-page](#carte/n02)\n\n[03 — Je peux écrire et mettre en forme du contenu](#carte/n03)\n\n[04 — Je peux modifier un passage précis](#carte/n04)\n\n[05 — Je peux renommer une page — titre modifié](#carte/n05)\n\n[06 — Je peux ajouter ou changer une icône](#carte/n06)\n\n[07 — Je peux ajouter ou changer une bannière](#carte/n07)\n\n[08 — Je peux dupliquer une page](#carte/n08)\n\n[09 — Je peux déplacer et ranger une page](#carte/n09)\n\n[10 — Je peux appliquer un modèle](#carte/n10)\n\n[11 — Je peux vérifier une page selon le forfait](#carte/n11)\n\n[12 — Je peux créer une base de données](#carte/n12)\n\n[13 — Je peux créer une base de tâches](#carte/n13)\n\n[14 — Je peux créer une base de projets](#carte/n14)\n\n[15 — Je peux créer une base de compétences](#carte/n15)\n\n[16 — Je peux ajouter et modifier des colonnes](#carte/n16)\n\n[17 — Je peux créer et remplir des entrées](#carte/n17)\n\n[18 — Je peux modifier des entrées](#carte/n18)\n\n[19 — Je peux utiliser statuts, dates, cases et nombres](#carte/n19)\n\n[20 — Je peux utiliser formules, relations et agrégations](#carte/n20)\n\n[21 — Je peux interroger une base en SQL](#carte/n21)\n\n[22 — Je peux interroger une vue existante](#carte/n22)\n\n[23 — Je peux créer une vue tableau](#carte/n23)\n\n[24 — Je peux créer une vue Kanban](#carte/n24)\n\n[25 — Je peux créer une vue liste](#carte/n25)\n\n[26 — Je peux créer une vue calendrier](#carte/n26)\n\n[27 — Je peux créer une vue chronologie](#carte/n27)\n\n[28 — Je peux créer une vue galerie](#carte/n28)\n\n[29 — Je peux créer un formulaire](#carte/n29)\n\n[30 — Je peux créer un graphique](#carte/n30)\n\n[31 — Je peux créer une vue carte sous condition](#carte/n31)\n\n[32 — Je peux créer un tableau de bord](#carte/n32)\n\n[33 — Je peux filtrer, trier et regrouper une vue](#carte/n33)\n\n[34 — Je peux renommer et reconfigurer une vue](#carte/n34)\n\n[35 — Je peux ajouter un commentaire](#carte/n35)\n\n[36 — Je peux lire les commentaires et discussions](#carte/n36)\n\n[37 — Je peux créer et joindre un fichier](#carte/n37)\n\n[38 — Je peux télécharger et rééditer un fichier texte](#carte/n38)\n\n[39 — Je peux intégrer un mini-outil HTML](#carte/n39)\n\n[40 — Je peux rechercher dans Notion](#carte/n40)\n\n[41 — Je peux lire une page, une base et sa structure](#carte/n41)\n\n[42 — Je peux retrouver les membres du workspace](#carte/n42)\n\n[43 — Je peux rechercher et lire les notes de réunion](#carte/n43)\n\n---\n\n# État final du catalogue\n\n## Résultat\n\n- **43 sous-pages de capacités**, numérotées et documentées\n- **4 nouvelles bases de données** : une base commune, une base de tâches, une base de projets et une base de compétences\n- **6 entrées de démonstration** avec statuts, priorités, dates, nombres, cases à cocher, tags et notes\n- Propriétés avancées : identifiant automatique, formule, relation et agrégation\n- Vues réelles : tableau, Kanban, liste, calendrier, chronologie, galerie, formulaire, graphique et tableau de bord\n- Démonstrations de page : création, sous-page, mise en forme, modification ciblée, renommage, icône, bannière, duplication, déplacement et modèle\n- Collaboration : commentaire créé puis relu\n- Fichiers : création, pièce jointe, téléchargement, réédition et intégration HTML\n- Recherche, lecture de structure, lecture d’une vue et lecture des membres du workspace\n\n## Capacités conditionnelles clairement identifiées\n\n1. **Vérification de page** : forfait Business ou Enterprise requis\n2. **Notes de réunion** : forfait Business ou supérieur requis\n3. **Interrogation SQL** : backend indisponible dans cette session\n4. **Vue carte** : nécessite une propriété géographique compatible\n\n> Le catalogue distingue volontairement ce qui fonctionne immédiatement, ce qui dépend du schéma d’une base et ce qui dépend du forfait ou du service activé.",
+      "liens": [
+        "l4",
+        "l3",
+        "n01",
+        "n04",
+        "l1",
+        "n38",
+        "l5",
+        "n26",
+        "n19",
+        "n08",
+        "n15",
+        "n25",
+        "n36",
+        "n10",
+        "n32",
+        "n37",
+        "n16",
+        "n02",
+        "n24",
+        "n03",
+        "n14",
+        "n12",
+        "n29",
+        "n17",
+        "n23",
+        "n31",
+        "n28",
+        "n35",
+        "n41",
+        "n21",
+        "n06",
+        "n18",
+        "n20",
+        "n07",
+        "n34",
+        "n39",
+        "n42",
+        "n30",
+        "n05",
+        "n43",
+        "n33",
+        "n09",
+        "l2",
+        "n40",
+        "n22",
+        "n13",
+        "n27",
+        "n11"
+      ],
+      "retroliens": [
+        "l6",
+        "l7"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n01",
+      "titre": "01 — Je peux créer une page",
+      "famille": "pages",
+      "texte": "## Démonstration\n\nCette page est elle-même la preuve : elle a été créée automatiquement dans le bon emplacement.\n\n## Usage\n\nCréer une note, un document, un espace de projet, une procédure ou un tableau de bord.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n02",
+      "titre": "02 — Je peux créer une sous-page",
+      "famille": "pages",
+      "texte": "## Démonstration\n\nUne page enfant sera créée à l’intérieur de celle-ci.\n\n## Usage\n\nConstruire une hiérarchie claire : espace → projet → section → document.\n\nSous-page de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n03",
+      "titre": "03 — Je peux écrire et mettre en forme du contenu",
+      "famille": "pages",
+      "texte": "## Titre de démonstration\n\n> Une citation peut être mise en évidence.\n\n- Liste à puces\n- **Texte en gras**\n- *Texte en italique*\n- `Texte en code`\n\n> [!note]- Bloc repliable\n> Du contenu peut être masqué puis développé.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n04",
+      "titre": "04 — Je peux modifier un passage précis",
+      "famille": "pages",
+      "texte": "## Texte de test\n\n✅ Passage modifié avec précision : seule cette phrase a été remplacée, le reste de la page est resté intact.\n\n## Pourquoi c’est utile\n\nCorriger une phrase, actualiser un statut ou insérer une section avec précision.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n05",
+      "titre": "05 — Je peux renommer une page — titre modifié",
+      "famille": "pages",
+      "texte": "## Démonstration\n\nLe titre de cette page sera modifié puis conservé sous sa forme finale.\n\n## Usage\n\nRenommer une note, normaliser une convention de nommage ou actualiser un projet.\n\n## Résultat\n\nLe titre affiché en haut a été changé automatiquement après la création de la page.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n06",
+      "titre": "06 — Je peux ajouter ou changer une icône",
+      "famille": "pages",
+      "texte": "## Démonstration\n\nL’icône 🧭 visible sur cette page a été ajoutée automatiquement.\n\n## Usage\n\nRendre la navigation plus rapide et distinguer visuellement les catégories.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n07",
+      "titre": "07 — Je peux ajouter ou changer une bannière",
+      "famille": "pages",
+      "texte": "## Démonstration\n\nLa couverture visible en haut de cette page a été définie automatiquement.\n\n## Usage\n\nCréer une identité visuelle pour un projet, une équipe ou une bibliothèque.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n08",
+      "titre": "08 — Je peux dupliquer une page",
+      "famille": "pages",
+      "texte": "## Démonstration\n\nUne page modèle sera dupliquée et placée sous cette page.\n\n## Usage\n\nRéutiliser une structure sans repartir de zéro.\n\n## Résultat\n\nUne copie réelle de la page « Je peux créer une page » a été lancée puis rangée ci-dessous.\n\nCopie de démonstration — créée par duplication\n\nLa copie existe réellement dans le workspace ; son contenu a été généré par duplication.\n\nLa copie peut aussi être déplacée sous une autre page après sa duplication.\n\nCopie de démonstration — créée par duplication",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n09",
+      "titre": "09 — Je peux déplacer et ranger une page",
+      "famille": "pages",
+      "texte": "## Démonstration\n\nUne page de test sera créée ailleurs puis déplacée ici.\n\n## Usage\n\nRéorganiser un workspace sans recréer le contenu.\n\n## Résultat attendu\n\nUne page de test sera déplacée sous cette page pour prouver le rangement hiérarchique.\n\nLa page « Page à ranger » a été créée séparément et sera placée ici.\n\nExemple déjà rangé au bon endroit\n\nLa démonstration de déplacement inclut une page source distincte et une page déjà rangée comme résultat visible.\n\nPage à ranger",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 2,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n10",
+      "titre": "10 — Je peux appliquer un modèle",
+      "famille": "pages",
+      "texte": "## Démonstration\n\nUne structure de page existante peut être appliquée comme modèle à une autre page.\n\n## Usage\n\nStandardiser comptes rendus, fiches de projet, procédures et briefs.\n\n## Titre de démonstration\n\n> Une citation peut être mise en évidence.\n\n- Liste à puces\n- **Texte en gras**\n- *Texte en italique*\n- `Texte en code`\n\n> [!note]- Bloc repliable\n> Du contenu peut être masqué puis développé.\n\n## Résultat\n\nLe modèle de la page « écrire et mettre en forme du contenu » a été appliqué à cette page.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n11",
+      "titre": "11 — Je peux vérifier une page selon le forfait",
+      "famille": "pages",
+      "texte": "## Capacité\n\nMarquer une page comme vérifiée et à jour, avec ou sans date d’expiration.\n\n## Condition\n\nCette fonction dépend du forfait Notion et du type de page ou de wiki.\n\n## Test réel\n\n⚠️ La vérification a été refusée par Notion : le workspace actuel ne dispose pas du forfait Business ou Enterprise requis. La capacité existe, mais elle est verrouillée par le forfait.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n12",
+      "titre": "12 — Je peux créer une base de données",
+      "famille": "bases",
+      "texte": "## Démonstration\n\nUne vraie base de données de démonstration sera créée dans cette page et alimentera les pages consacrées aux vues.\n\n## Usage\n\nCentraliser des tâches, projets, idées, contenus, clients ou ressources.\n\nBase commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n13",
+      "titre": "13 — Je peux créer une base de tâches",
+      "famille": "bases",
+      "texte": "## Démonstration\n\nUne base typée « tâches » peut être créée avec les propriétés canoniques de Notion.\n\n## Usage\n\nSuivi opérationnel, responsabilités, échéances et avancement.\n\nTâches — démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n14",
+      "titre": "14 — Je peux créer une base de projets",
+      "famille": "bases",
+      "texte": "## Démonstration\n\nUne base typée « projets » peut être créée avec une structure cohérente prête à l’emploi.\n\n## Usage\n\nPortefeuille de projets, objectifs, jalons et pilotage.\n\nProjets — démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n15",
+      "titre": "15 — Je peux créer une base de compétences",
+      "famille": "bases",
+      "texte": "## Démonstration\n\nUne base typée « compétences » peut être créée pour organiser savoirs et niveaux.\n\n## Usage\n\nCartographie des compétences, apprentissage et progression.\n\nCompétences — démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n16",
+      "titre": "16 — Je peux ajouter et modifier des colonnes",
+      "famille": "bases",
+      "texte": "## Capacité\n\nAjouter, renommer, convertir ou retirer des propriétés d’une base.\n\n## Exemples\n\nStatut, priorité, date, personne, fichier, URL, nombre, formule, relation et agrégation.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n17",
+      "titre": "17 — Je peux créer et remplir des entrées",
+      "famille": "bases",
+      "texte": "## Capacité\n\nCréer plusieurs lignes dans une base et renseigner leurs propriétés en une seule opération.\n\n## Usage\n\nImporter un lot de tâches, d’idées, de contenus ou de contacts.\n\nVue de Base commune de démonstration — 3a1e4fa3b0",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n18",
+      "titre": "18 — Je peux modifier des entrées",
+      "famille": "bases",
+      "texte": "## Capacité\n\nActualiser une ligne existante sans toucher aux autres propriétés.\n\n## Usage\n\nChanger un statut, une date, une priorité ou une valeur numérique.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n19",
+      "titre": "19 — Je peux utiliser statuts, dates, cases et nombres",
+      "famille": "bases",
+      "texte": "## Démonstration\n\nLa base commune contient des statuts, sélections, dates, cases à cocher et nombres.\n\n## Usage\n\nConstruire des systèmes de suivi réellement calculables et filtrables.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n20",
+      "titre": "20 — Je peux utiliser formules, relations et agrégations",
+      "famille": "bases",
+      "texte": "## Capacité avancée\n\nCréer des formules, relier plusieurs bases et calculer des agrégations à travers ces relations.\n\n## Usage\n\nBudgets, dépendances, portefeuille de projets et indicateurs consolidés.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n21",
+      "titre": "21 — Je peux interroger une base en SQL",
+      "famille": "bases",
+      "texte": "## Capacité\n\nLire, filtrer, compter et agréger les données d’une base avec des requêtes SQL sécurisées.\n\n## Usage\n\nRapports, contrôles qualité, analyses et synthèses automatiques.\n\n## Condition\n\nCette fonction dépend du forfait Notion AI.\n\n## Test réel\n\n⚠️ La requête SQL a été tentée deux fois, mais le backend de cette connexion a répondu que l’outil SQL n’était pas disponible dans la session. La base et son schéma sont compatibles ; l’exécution SQL reste conditionnée à l’activation effective du service et au forfait Notion AI.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n22",
+      "titre": "22 — Je peux interroger une vue existante",
+      "famille": "recherche",
+      "texte": "## Capacité\n\nLire exactement les éléments visibles dans une vue, en respectant ses filtres et ses tris.\n\n## Usage\n\nRésumer un tableau « Cette semaine », « En retard » ou « Priorité haute ».\n\n## Test réel réussi\n\n✅ La vue tableau a été interrogée directement. Elle a renvoyé les **6 entrées** dans l’ordre défini par la vue, avec leurs propriétés et leurs dates.\n\nCela permet ensuite de produire un résumé, un rapport ou un contrôle sans modifier la base.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n23",
+      "titre": "23 — Je peux créer une vue tableau",
+      "famille": "vues",
+      "texte": "## Démonstration\n\nUne vue tableau liée à la base commune sera ajoutée ici.\n\n## Usage\n\nÉdition dense et comparaison de nombreuses propriétés.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n24",
+      "titre": "24 — Je peux créer une vue Kanban",
+      "famille": "vues",
+      "texte": "## Démonstration\n\nUne vue en colonnes groupée par statut sera ajoutée ici.\n\n## Usage\n\nVisualiser le flux de travail et déplacer les cartes entre les étapes.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n25",
+      "titre": "25 — Je peux créer une vue liste",
+      "famille": "vues",
+      "texte": "## Démonstration\n\nUne vue liste compacte sera ajoutée ici.\n\n## Usage\n\nLecture rapide d’un catalogue ou d’une file d’éléments.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n26",
+      "titre": "26 — Je peux créer une vue calendrier",
+      "famille": "vues",
+      "texte": "## Démonstration\n\nUne vue calendrier basée sur la date sera ajoutée ici.\n\n## Usage\n\nPlanification éditoriale, échéances et événements.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n27",
+      "titre": "27 — Je peux créer une vue chronologie",
+      "famille": "vues",
+      "texte": "## Démonstration\n\nUne chronologie utilisant les dates de début et de fin sera ajoutée ici.\n\n## Usage\n\nRoadmap, planning de projet et chevauchements.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n28",
+      "titre": "28 — Je peux créer une vue galerie",
+      "famille": "vues",
+      "texte": "## Démonstration\n\nUne vue galerie de cartes sera ajoutée ici.\n\n## Usage\n\nPortfolio, bibliothèque visuelle, produits ou inspirations.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n29",
+      "titre": "29 — Je peux créer un formulaire",
+      "famille": "vues",
+      "texte": "## Démonstration\n\nUne vue formulaire reliée à la base commune sera créée ici.\n\n## Usage\n\nCollecter des demandes, idées, candidatures ou retours.\n\nVue de Base commune de démonstration\n\n## Résultat\n\n✅ Un formulaire ouvert et relié à la base commune a été créé dans cette page. Les réponses alimentent directement la même source de données que les autres vues.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n30",
+      "titre": "30 — Je peux créer un graphique",
+      "famille": "vues",
+      "texte": "## Démonstration\n\nUne vue graphique sera tentée avec les données de la base commune.\n\n## Usage\n\nRépartition par statut, volume d’éléments et indicateurs.\n\nVue de Base commune de démonstration\n\n## Résultat\n\n✅ Un graphique en barres a été créé et groupé par statut. Il compte automatiquement le nombre d’éléments dans chaque catégorie.\n\nLa configuration a aussi permis d’identifier la syntaxe exacte exigée par Notion pour définir l’axe de regroupement.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n31",
+      "titre": "31 — Je peux créer une vue carte sous condition",
+      "famille": "vues",
+      "texte": "## Capacité\n\nCréer une carte lorsque la base possède une propriété de lieu compatible.\n\n## Condition\n\nLa démonstration réelle nécessite une colonne géographique prise en charge par la base source.\n\n## Test réel\n\n⚠️ La création d’une vue carte a été tentée. Notion l’a refusée parce que la base commune ne possède pas de propriété géographique nommée « Lieu ».\n\nLa vue carte devient disponible dès qu’une base contient une propriété de lieu compatible : la capacité est donc réelle, mais dépend du schéma de la base source.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n32",
+      "titre": "32 — Je peux créer un tableau de bord",
+      "famille": "vues",
+      "texte": "## Démonstration\n\nUne vue tableau de bord connectée à la base commune sera ajoutée ici.\n\n## Usage\n\nRéunir plusieurs angles de lecture dans une interface de pilotage.\n\nSans titre\n\n## Résultat\n\n✅ Une vue de type tableau de bord a été créée et reliée à la base commune. Elle constitue un conteneur prêt à recevoir plusieurs widgets et angles de pilotage.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n33",
+      "titre": "33 — Je peux filtrer, trier et regrouper une vue",
+      "famille": "vues",
+      "texte": "## Capacité\n\nConfigurer filtres, tris, regroupements, propriétés visibles, colonnes figées et affichage des cellules.\n\n## Usage\n\nCréer une vue adaptée à une décision précise.\n\nVue de Base commune de démonstration\n\n## Test réel réussi\n\n✅ La vue a été filtrée sur le statut « En cours », puis triée par score décroissant. Une lecture de contrôle a confirmé qu’elle ne renvoie qu’une seule entrée : **Analyser les données**.\n\nLe filtre, le tri et la sélection des colonnes sont donc effectivement appliqués.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n34",
+      "titre": "34 — Je peux renommer et reconfigurer une vue",
+      "famille": "vues",
+      "texte": "## Capacité\n\nModifier une vue existante sans recréer la base.\n\n## Usage\n\nFaire évoluer un système au fil du travail.\n\nVue de Base commune de démonstration",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 1,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n35",
+      "titre": "35 — Je peux ajouter un commentaire",
+      "famille": "fichiers",
+      "texte": "## Démonstration\n\nUn commentaire de test sera ajouté à cette page.\n\n## Usage\n\nTracer une décision, demander une validation ou laisser du contexte.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n36",
+      "titre": "36 — Je peux lire les commentaires et discussions",
+      "famille": "fichiers",
+      "texte": "## Capacité\n\nLire les discussions de page et les commentaires attachés à des blocs précis.\n\n## Usage\n\nProduire une synthèse des retours ou identifier les décisions ouvertes.\n\n## Test réel réussi\n\n✅ La discussion de la page 35 a été retrouvée et lue, avec son auteur, sa date, son état ouvert et son contenu complet.\n\n**Commentaire lu :** « Commentaire créé automatiquement. Cette discussion démontre la traçabilité, la collaboration et la possibilité de relire ensuite les échanges. »",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n37",
+      "titre": "37 — Je peux créer et joindre un fichier",
+      "famille": "fichiers",
+      "texte": "## Démonstration\n\nUn fichier texte téléchargeable sera créé puis joint ici.\n\n## Formats texte pris en charge\n\nMarkdown, texte, CSV, JSON, XML, YAML, TSV, calendrier, GPX, SVG, CSS et HTML.\n\n## Fichier créé\n\ndemonstration-fichier-notion.txt *(hors instantané)*",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n38",
+      "titre": "38 — Je peux télécharger et rééditer un fichier texte",
+      "famille": "fichiers",
+      "texte": "## Capacité\n\nRécupérer le contenu d’un petit fichier texte créé via la connexion, le modifier puis téléverser une nouvelle version.\n\n## Usage\n\nMettre à jour un export ou un artefact sans tout reconstruire.\n\n## Cycle complet réussi\n\n1. La version 1 a été créée et jointe.\n2. Son contenu a été téléchargé par la connexion.\n3. Il a été relu et enrichi.\n4. La version 2 ci-dessous a été téléversée.\n\ndemonstration-fichier-notion-version-2.txt *(hors instantané)*",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n39",
+      "titre": "39 — Je peux intégrer un mini-outil HTML",
+      "famille": "fichiers",
+      "texte": "## Démonstration\n\nUn mini-composant HTML autonome sera intégré dans cette page.\n\n## Usage\n\nPrévisualisation de rapports, prototypes légers et tableaux de bord statiques.\n\n## Mini-outil intégré\n\n*Intégration originale non incluse dans cet instantané.*",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n40",
+      "titre": "40 — Je peux rechercher dans Notion",
+      "famille": "recherche",
+      "texte": "## Capacité\n\nRechercher des pages, bases et contenus dans le workspace et, selon les connexions, dans d’autres sources reliées.\n\n## Usage\n\nRetrouver rapidement une décision, un document ou un projet.\n\n## Test réel réussi\n\n✅ Une recherche ciblée sur « mini-outil HTML intégré » a retrouvé la page 39 en premier résultat, ainsi que d’autres contenus liés du laboratoire.\n\nLa recherche peut être limitée à une page et à toute sa descendance.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n41",
+      "titre": "41 — Je peux lire une page, une base et sa structure",
+      "famille": "recherche",
+      "texte": "## Capacité\n\nLire le contenu complet d’une page, ses propriétés, ses enfants, ses bases et leurs schémas.\n\n## Usage\n\nAuditer un système avant de le modifier.\n\n## Test réel réussi\n\n✅ La base commune a été lue comme une structure complète. Elle contient **14 propriétés**, dont : titre, texte, nombres, statuts, sélections, multi-sélections, cases, dates, identifiant automatique, date de création, formule, relation et agrégation.\n\nLa lecture révèle aussi les valeurs autorisées, le schéma SQL et les propriétés calculées qui ne sont pas interrogeables directement.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n42",
+      "titre": "42 — Je peux retrouver les membres du workspace",
+      "famille": "recherche",
+      "texte": "## Capacité\n\nLister ou rechercher les membres et invités accessibles dans l’espace Notion.\n\n## Usage\n\nRenseigner des propriétés « Personne » et préparer des collaborations.\n\n## Test réel réussi\n\n✅ Le workspace a renvoyé **2 identités accessibles** : un membre humain et le bot d’intégration Notion MCP.\n\nCette lecture permet de retrouver les identifiants nécessaires aux propriétés « Personne » sans exposer inutilement les coordonnées dans les pages.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "n43",
+      "titre": "43 — Je peux rechercher et lire les notes de réunion",
+      "famille": "recherche",
+      "texte": "## Capacité\n\nFiltrer les notes de réunion par date, titre, créateur ou participants et lire leurs contenus lorsque disponibles.\n\n## Usage\n\nExtraire décisions, actions et suivis de réunions.\n\n## Test réel\n\n⚠️ La recherche des notes de réunion a été tentée sur le mois écoulé. Notion l’a refusée car le workspace actuel n’a pas le forfait **Business ou supérieur**.\n\nLa capacité existe et peut filtrer par date, titre, créateur ou participants, mais elle reste verrouillée par l’abonnement actuel.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "l1",
+      "titre": "Guide du laboratoire",
+      "famille": "lab",
+      "texte": "Cette sous-page explique comment lire le laboratoire.\n\n- La base suit les éléments créés.\n- Les vues transforment les mêmes données.\n- Les fichiers démontrent l’export et le téléchargement.\n\n> Rien ici n’a été supprimé ailleurs dans le workspace.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "l2",
+      "titre": "Journal technique",
+      "famille": "lab",
+      "texte": "- Page trouvée et inspectée\n- Icône et bannière ajoutées\n- Structure éditoriale créée\n- Base de données créée et remplie\n- Vues Kanban et calendrier ajoutées\n- Pièces jointes préparées\n- Commentaire collaboratif ajouté",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "l3",
+      "titre": "Galerie d’idées",
+      "famille": "lab",
+      "texte": "## Organisation\n\n- Tableau de bord\n- Base multi-propriétés\n- Pages enfants\n- Fichiers multi-formats\n\n## Extension possible\n\nCréer ensuite un système complet de projets, connaissances, objectifs ou CRM à partir de cette structure.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "l4",
+      "titre": "Table d’expérimentation",
+      "famille": "lab",
+      "texte": "## Base de données Notion : Table d’expérimentation\n\n### Fiches (4)\n- Ajouter les fichiers\n- Construire la table\n- Créer les sous-pages\n- Tester les commentaires\n\n## Entrées et sous-pages\n\n- Tester les commentaires\n- Créer les sous-pages\n- Ajouter les fichiers\n- Construire la table",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 4,
+      "autresRetroliens": 1
+    },
+    {
+      "id": "l5",
+      "titre": "README-18-juillet",
+      "famille": "lab",
+      "texte": "# Laboratoire Notion — 18 juillet 2026\n\nCe fichier démontre la création et l’ajout d’une pièce jointe téléchargeable dans Notion.\n\n## Contenu\n- Tableau structuré\n- Sous-pages\n- Mise en forme\n- Ressources\n\nCréé automatiquement le 18 juillet 2026.",
+      "liens": [],
+      "retroliens": [
+        "centre"
+      ],
+      "autresLiens": 0,
+      "autresRetroliens": 0
+    },
+    {
+      "id": "l6",
+      "titre": "MANIFESTE — Retours arrière IPCRA, pages d’origine et destinations",
+      "famille": "lab",
+      "texte": "> [!info] 🛡️\n> **MANIFESTE TECHNIQUE DE LA MIGRATION IPCRA**\n>\n> Chaque ligne référence une page **originale** par son identifiant stable. L'ancien parent est indiqué par section ; la destination est le sous-dossier qui contient désormais la page. Aucun contenu original n'a été copié, supprimé ou réécrit dans ce manifeste.\n\n## Comment revenir en arrière\n\nPour chaque déplacement, utiliser l’identifiant Notion de la page et son **ancien parent** indiqué ci-dessous. Pour les 27 anciennes pages privées de premier niveau, voir l’inventaire du 00 · Registre de migration et retour arrière. Éviter de recréer une nouvelle page : un retour arrière consiste à déplacer l’original.\n\nLes contenus et sous-pages ont été préservés par les opérations de déplacement. Ce registre n’est **pas** une sauvegarde externe complète du workspace ; les automatisations tierces et les éventuelles règles d’accès doivent être contrôlées séparément.\n\n**Date de migration :** 29 octobre 2026.\n\n---\n\n## Instructions IA : 50 pages originales regroupées\n\n**Ancien parent commun :** Instructions IA. Le PORTAIL IPCRA reste directement dans ce parent.\n\n### 01 Pilotage (11)\n\n**Nouveau parent :** 01 · Pilotage, outils et développement.\n\n- html creator : html creator\n- Instruction ultime : Instruction ultime\n- coordinateur personnel de la journée. : coordinateur personnel de la journée.\n- Instruction de démarrage V10 : Instruction de démarrage V10\n- EXPORT RAPIDE : EXPORT RAPIDE\n- instruction pour codex : instruction pour codex\n- Livrer une application Web avec URL publique : Livrer une application Web avec URL publique\n- De la PWA à l’APK : De la PWA à l’APK\n- Création d'application avec MCP : Création d'application avec MCP\n- Utilisation plus ciblée de REA : Utilisation plus ciblée de REA\n- Inttention vers exécution : Inttention vers exécution\n\n### 02 Analyse (13)\n\n**Nouveau parent :** 02 · Analyse, raisonnement et expertise.\n\n- Miroir textuel : Miroir textuel\n- Amélioration de réponse : Amélioration de réponse\n- Répète : Répète\n- Repartir de zéro pour une meilleure réponse : Repartir de zéro pour une meilleure réponse\n- Objets & lieux — Analyse au-delà des apparences : Objets & lieux — Analyse au-delà des apparences\n- Partenaire de développement d’idée : Partenaire de développement d’idée\n- Incarnation cognitive augmentée : Incarnation cognitive augmentée\n- Contrario : Contrario\n- (Sans titre) : Page sans titre\n- Transformer une réussite particulière en métaprompt universel : Transformer une réussite particulière en métaprompt universel\n- référence  d'une réponse : référence  d'une réponse\n- Méta-Expertise : Méta-Expertise\n- Ce qui mérite mon attention : Ce qui mérite mon attention\n\n### 03 Voix (5)\n\n**Nouveau parent :** 03 · Voix, audio et transcription.\n\n- retranscription  video : retranscription  video\n- Tonalite mode vocal : Tonalite mode vocal\n- Instruction por le podcast de Notebooklm : Instruction por le podcast de Notebooklm\n- Mise en forme pour lecture vocale, à contenu strictement inchangé : Mise en forme pour lecture vocale, à contenu strictement inchangé\n- Lecteur vocal : Lecteur vocal\n\n### 04 Rédaction (6)\n\n**Nouveau parent :** 04 · Résumer, rédiger et communiquer.\n\n- Résumé : Résumé\n- Résumé de conversation : Résumé de conversation\n- Résumer PDF : Résumer PDF\n- EMAIL PRO : EMAIL PRO\n- Résumé de conversation V3 : Résumé de conversation V3\n- Résumé de conversation V2 : Résumé de conversation V2\n\n### 05 Apprentissage (7)\n\n**Nouveau parent :** 05 · Étudier, rechercher et apprendre.\n\n- Recherche / site archives  : Recherche / site archives\n- Extraire l'utilité de livre de développement personnel PDF : Extraire l'utilité de livre de développement personnel PDF\n- Coran 1 — Versets : Coran 1 — Versets\n- Créateur de cours universel : Créateur de cours universel\n- Déballage intégral d’une page : Déballage intégral d’une page\n- Coran 2 — versets : Coran 2 — versets\n- Hadith : Hadith\n\n### 06 Visuels (7)\n\n**Nouveau parent :** 06 · Images, visualisation et mise en forme.\n\n- Image texte écrire à la main : Image texte écrire à la main\n- Transform Image réel : Transform Image réel\n- Image — Générer l’image parfaite d’une idée : Image — Générer l’image parfaite d’une idée\n- Conversation — Générer l’image parfaite : Conversation — Générer l’image parfaite\n- Visualisation : Visualisation\n- Notion — mise en forme visuelle des blocs : Notion — mise en forme visuelle des blocs\n- MENTALIST AI – L’ŒIL QUI VOIT AU-DELÀ DES APPARENCES : MENTALIST AI – L’ŒIL QUI VOIT AU-DELÀ DES APPARENCES\n\n### 07 Résultats (1)\n\n**Nouveau parent :** 07 · Résultats et critères de validation.\n\n- résultat attendu : résultat attendu\n\n## Archives historiques : 93 pages originales réparties\n\n**Ancien parent commun :** Archives . Ne jamais réactiver automatiquement une tâche historique.\n\n### 01 Emploi et anciennes tâches (35)\n\n**Nouveau parent :** 01 · Emploi, démarches et anciennes tâches.\n\n- Mes démarches de recherche d’emploi : Mes démarches de recherche d’emploi\n- Vérifier la réouverture ou une nouvelle procédure d’inscription EAD, puis déposer la candidature : Vérifier la réouverture ou une nouvelle procédure d’inscription EAD, puis déposer la candidature\n- Relancer l’Institut provincial Gabrielle Petit de Tournai après le retour de la personne responsable : Relancer l’Institut provincial Gabrielle Petit de Tournai après le retour de la personne responsable\n- Déposer ma candidature spontanée d’enseignant contractuel dans l’Académie de Lille : Déposer ma candidature spontanée d’enseignant contractuel dans l’Académie de Lille\n- Scanner le diplôme retrouvé et constituer le dossier maître de candidature : Scanner le diplôme retrouvé et constituer le dossier maître de candidature\n- Finaliser les candidatures GRETA et relancer GRETA Lille Métropole et Laho Formation Roubaix : Finaliser les candidatures GRETA et relancer GRETA Lille Métropole et Laho Formation Roubaix\n- Relancer la Ville de Mouscron et l’ICET pour transformer ma candidature recommandée en possibilité d’embauche : Relancer la Ville de Mouscron et l’ICET pour transformer ma candidature recommandée en possibilité d’embauche\n- Piloter mes candidatures d’enseignement avec Fab 5 sur Primoweb, JobEcole et les sites officiels : Piloter mes candidatures d’enseignement avec Fab 5 sur Primoweb, JobEcole et les sites officiels\n- Postuler chez Cefora et à l’EFP Bruxelles via leurs formulaires en ligne : Postuler chez Cefora et à l’EFP Bruxelles via leurs formulaires en ligne\n- Relancer les écoles secondaires contactées fin juillet : Relancer les écoles secondaires contactées fin juillet\n- Répondre aux 30 offres d’emploi PRIMOWEB avant le 24 août 2026 : Répondre aux 30 offres d’emploi PRIMOWEB avant le 24 août 2026\n- Relancer MireWapi Tournai par téléphone : Relancer MireWapi Tournai par téléphone\n- Prospecter les CFA et organismes de formation français et créer des alertes emploi ciblées : Prospecter les CFA et organismes de formation français et créer des alertes emploi ciblées\n- Renouveler ma disponibilité PRIMOWEB puis regarder les nouvelles offres : Renouveler ma disponibilité PRIMOWEB puis regarder les nouvelles offres\n- Finaliser mon profil LinkedIn pour les candidatures d’enseignement et de formation : Finaliser mon profil LinkedIn pour les candidatures d’enseignement et de formation\n- Relancer l’EAFC Ath par téléphone : Relancer l’EAFC Ath par téléphone\n- Faire produire par Fab5 le document Word « Démarches et connaissances » : Faire produire par Fab5 le document Word « Démarches et connaissances »\n- Vérifier et suivre la candidature AEBE pour les écoles belges à l’étranger : Vérifier et suivre la candidature AEBE pour les écoles belges à l’étranger\n- Suivre et relancer la candidature auprès d’Eurometropolitan e-Campus Tournai : Suivre et relancer la candidature auprès d’Eurometropolitan e-Campus Tournai\n- Demander l’attestation de comparabilité ENIC-NARIC pour mon bachelier belge : Demander l’attestation de comparabilité ENIC-NARIC pour mon bachelier belge\n- Relancer les établissements de promotion sociale restés sans réponse : Relancer les établissements de promotion sociale restés sans réponse\n- Créer une alerte emploi « formateur » sur alterjob.be pour le Hainaut *(hors instantané)* : Créer une alerte emploi « formateur » sur alterjob.be *(hors instantané)* pour le Hainaut\n- Appeler le SAAREC et lancer le préaccord collégial pour l’enseignement catholique du Nord : Appeler le SAAREC et lancer le préaccord collégial pour l’enseignement catholique du Nord\n- Suivre et relancer la candidature auprès de Lire et Écrire Wallonie picarde : Suivre et relancer la candidature auprès de Lire et Écrire Wallonie picarde\n- Relancer l’IFAPME Wallonie picarde par téléphone : Relancer l’IFAPME Wallonie picarde par téléphone\n- Contacter Saint-Henri Mouscron pour une candidature dans le secondaire : Contacter Saint-Henri Mouscron pour une candidature dans le secondaire\n- Ajuster la porte d’entrée de la maison : Ajuster la porte d’entrée de la maison\n- Faire vérifier et renforcer la confidentialité de mon compte Facebook avec Code God : Faire vérifier et renforcer la confidentialité de mon compte Facebook avec Code God\n- Faire auditer et renforcer la confidentialité de mon compte Facebook avec Code God : Faire auditer et renforcer la confidentialité de mon compte Facebook avec Code God\n- Préparer un programme ciblé d’exercices d’élocution pour une personne de 15 ans : Préparer un programme ciblé d’exercices d’élocution pour une personne de 15 ans\n- Créer le programme de séances et la fiche de suivi des exercices d’élocution : Créer le programme de séances et la fiche de suivi des exercices d’élocution\n- Acheter la pile CR1620, une brosse à dents et des lames de rasoir : Acheter la pile CR1620, une brosse à dents et des lames de rasoir\n- Mes nouvelles tâches : Mes nouvelles tâches\n- Archives système — ancien gestionnaire de tâches : Archives système — ancien gestionnaire de tâches\n- LinkedIn : LinkedIn\n\n### 02 IA et informatique historique (31)\n\n**Nouveau parent :** [02 · IA, informatique et versions précédentes](#carte/l7).\n\n- 👨‍💻 Developer OS : 👨‍💻 Developer OS\n- [Ce que je peux faire dans Notion](#carte/centre) : Ce que je peux faire dans Notion\n- Bibliothèque des cas d’usage validés : Bibliothèque des cas d’usage validés\n- Prompt IA : Prompt IA\n- Prompts personnalisés : Prompts personnalisés\n- Dépannage informatique — solutions validées : Dépannage informatique — solutions validées\n- Transcription MP3 : Transcription MP3\n- Meta Quest 3 : Meta Quest 3\n- Cas d’usage de prompt : Cas d’usage de prompt\n- super-mode-vocal-protocol — privé : super-mode-vocal-protocol — privé\n- Mon Notion : Mon Notion\n- IA : IA\n- Ancienne Instructions : Ancienne Instructions\n- Instructions IA (1) : Instructions IA (1)\n- Mémoire centrale IA : Mémoire centrale IA\n- Réussites chatgpt  : Réussites chatgpt\n- Résumé de conversation (1) : Résumé de conversation (1)\n- Simulation vocale : Simulation vocale\n- Questions test Codex navigateur — Prompt prioritaire pour Codex : Questions test Codex navigateur — Prompt prioritaire pour Codex\n- ARCHIVE V8 — remplacée par la V9 le 13/10/2026 — Instruction de démarrage V8 — ChatGPT pilote le PC, le téléphone et le Linux Grok : ARCHIVE V8 — remplacée par la V9 le 13/10/2026 — Instruction de démarrage V8 — ChatGPT pilote le PC, le téléphone et le Linux Grok\n- Résumé simple : Résumé simple\n- Analyse universelle : Analyse universelle\n- ARCHIVE V9 — remplacée par la V10 — Instruction de démarrage PC, téléphone et Linux Grok : ARCHIVE V9 — remplacée par la V10 — Instruction de démarrage PC, téléphone et Linux Grok\n- ARCHIVE — Utilisation de Linux par ChatGPT — remplacée par la V10 : ARCHIVE — Utilisation de Linux par ChatGPT — remplacée par la V10\n- ARCHIVE — Réparation du pont Grok (13 octobre 2026) — intégrée à la V10 : ARCHIVE — Réparation du pont Grok (13 octobre 2026) — intégrée à la V10\n- ARCHIVE — Accès à la Mémoire Multi-Agents — intégré à la V10 : ARCHIVE — Accès à la Mémoire Multi-Agents — intégré à la V10\n- ARCHIVE — Changer le compte Remote Desktop Commander — intégré à la V10 : ARCHIVE — Changer le compte Remote Desktop Commander — intégré à la V10\n- MENTALIST AI — Original archivé (avant refonte du 14 octobre 2026) : MENTALIST AI — Original archivé (avant refonte du 14 octobre 2026)\n- Projet de la Mémoire Multi-Agents : Projet de la Mémoire Multi-Agents\n- Projet du mercredi 1er octobre 2026 : Projet du mercredi 1er octobre 2026\n- Moteur de capitalisation IA : Moteur de capitalisation IA\n\n### 03 Spiritualité et lectures historiques (10)\n\n**Nouveau parent :** 03 · Spiritualité, lectures et développement personnel.\n\n- Méditations des versets du Coran : Méditations des versets du Coran\n- Cœur et poitrine dans le Coran — cartographie et pistes d’étude : Cœur et poitrine dans le Coran — cartographie et pistes d’étude\n- Du murmure dans la poitrine à l’état du cœur : Du murmure dans la poitrine à l’état du cœur\n- Synthèse maître — Miracle Morning : Synthèse maître — Miracle Morning\n- Synthèse maître : Synthèse maître\n- Méta-prompt — Extraire le meilleur du développement personnel : Méta-prompt — Extraire le meilleur du développement personnel\n- Exercices de la vidéo : Exercices de la vidéo\n- Exercices de la vidéo : Exercices de la vidéo\n- Livre COMPRÉHENSION AUGMENTÉE : Livre COMPRÉHENSION AUGMENTÉE\n- Résumé de vidéo Youtube : Résumé de vidéo Youtube\n\n### 04 Projets passés (6)\n\n**Nouveau parent :** 04 · Projets, business et expériences historiques.\n\n- Projet Marco : Projet Marco\n- Dossier NŪR — index, installation, sauvegarde et récupération : Dossier NŪR — index, installation, sauvegarde et récupération\n- Finaliser et valider NŪR, la PWA coranique multi-appareils : Finaliser et valider NŪR, la PWA coranique multi-appareils\n- SMART : SMART\n- Idée projet vendre aux entreprises : Idée projet vendre aux entreprises\n- Projet de business : Projet de business\n\n### 05 Vie personnelle et références (11)\n\n**Nouveau parent :** 05 · Journal, vie pratique et références diverses.\n\n- Mes habitudes : Mes habitudes\n- Journal & vécu : Journal & vécu\n- Objectifs : Objectifs\n- Mes achats : Mes achats\n- Tunisie : Tunisie\n- Lille — Idées de choses à faire : Lille — Idées de choses à faire\n- Quelques notes de la journée d’aujourd’hui — 21 juillet 2026 : Quelques notes de la journée d’aujourd’hui — 21 juillet 2026\n- Répertoire de contacts administratifs et urgences : Répertoire de contacts administratifs et urgences\n- A faire aujourd'hui : A faire aujourd'hui\n- 7 septembre 2026 : 7 septembre 2026\n- Mercredi 30 septembre 2026 : Mercredi 30 septembre 2026\n\n## Regroupements complémentaires : 10 casquettes et 8 ressources\n\n**Ancien parent commun des 10 casquettes :** 03 · Casquettes — Responsabilités durables.\n\n**Ancien parent commun des 8 ressources :** 04 · Ressources — Savoir et méthodes.\n\n### Casquettes / 01 Environnement numérique (4)\n\n**Nouveau parent :** 01 · Environnement numérique.\n\n- Projet téléphone : Projet téléphone\n- Projet PC : Projet PC\n- Meta Quest : Meta Quest\n- Objectif Linux : Objectif Linux\n\n### Casquettes / 02 Vie pratique (2)\n\n**Nouveau parent :** 02 · Vie pratique et administration.\n\n- Enregistrement de conversation audio : Enregistrement de conversation audio\n- Renault Mégane fiche technique : Renault Mégane fiche technique\n\n### Casquettes / 03 Foi (2)\n\n**Nouveau parent :** 03 · Foi et lecture coranique.\n\n- Avancement de la lecture du Coran — parcours libre : Avancement de la lecture du Coran — parcours libre\n- Islam : Islam\n\n### Casquettes / 04 Profession (1)\n\n**Nouveau parent :** 04 · Parcours et visibilité professionnelle.\n\n- LinkedIn *(hors instantané)* : LinkedIn *(hors instantané)*\n\n### Casquettes / 05 Veille (1)\n\n**Nouveau parent :** 05 · Veilles et opportunités.\n\n- Deuxième : Deuxième\n\n### Ressources / 01 Réalisations (2)\n\n**Nouveau parent :** ARCHIVE — 01 · Réalisations et procédures réutilisables (centralisées dans Acquis le 01/11/2026).\n\n- ARCHIVE — Réalisations — applications et expériences (voir Acquis › Réussites) : Projet application\n- Séparation l'instrumental et voix : Séparation l'instrumental et voix\n\n### Ressources / 02 Bibliothèque (3)\n\n**Nouveau parent :** 02 · Bibliothèque, lectures et réflexions.\n\n- Fiche de texte  : Fiche de texte\n- Notes & réflexions : Notes & réflexions\n- Livres PDF : Livres PDF\n\n### Ressources / 03 Idées (3)\n\n**Nouveau parent :** 03 · Idées, exploration et opportunités.\n\n- Idées : Idées\n- Postuler plus tard : Postuler plus tard\n- Trading et crypto : Trading et crypto\n\n## Déplacements transversaux et consolidation Acquis\n\nLes lignes ci-dessous documentent les déplacements qui ne sont pas couverts par les sections précédentes :\n\n| Page stable | Ancien parent | Nouveau parent |\n| --- | --- | --- |\n| Projet de la Mémoire Multi-Agents | Sinistre Peugeot — assurance et indemnisation | Archives  |\n| Projet du mercredi 1er octobre 2026 | Sinistre Peugeot — assurance et indemnisation | Archives  |\n| Moteur de capitalisation IA | Sinistre Peugeot — assurance et indemnisation | Archives  |\n| Idée — activité de vente de véhicules via SMart | Sinistre Peugeot — assurance et indemnisation | Idées |\n| 2emain.be *(hors instantané)* | Sinistre Peugeot — assurance et indemnisation | Deuxième |\n| Bac de capture | Archives  | 01 · Inbox — À traiter |\n| Acquis — instruction | Instructions IA | Acquis |\n\n**Ancienne racine privée (27 pages) :** se reporter au registre parent pour la catégorie de destination de chaque page.\n\n## Statut technique\n\n- 50 pages d’instructions spécialisées réparties, PORTAIL IPCRA maintenu en accès direct.\n- 93 pages historiques réparties dans cinq ensembles.\n- 10 pages de casquettes et 8 pages de ressources regroupées sous des intercalaires.\n- 6 déplacements transversaux internes ; Instruction Acquis rangée dans Acquis lors de l’étape précédente.\n- Aucune suppression de contenu source ni page recréée pour remplacer un original.\n- Les ressources externes, automatisations et droits de partage doivent être contrôlés dans leurs propres environnements ; un déplacement Notion ne démontre pas leur fonctionnement.",
+      "liens": [
+        "l7",
+        "centre"
+      ],
+      "retroliens": [],
+      "autresLiens": 191,
+      "autresRetroliens": 2
+    },
+    {
+      "id": "l7",
+      "titre": "02 · IA, informatique et versions précédentes",
+      "famille": "lab",
+      "texte": "> [!note] 🧠\n> **Anciennes instructions, systèmes, méthodes et expériences techniques.** Vérifier les dates et consulter les versions actives dans Ressources avant toute réutilisation.\n\n👨‍💻 Developer OS\n\n[Ce que je peux faire dans Notion](#carte/centre)\n\nBibliothèque des cas d’usage validés\n\nPrompt IA\n\nPrompts personnalisés\n\nDépannage informatique — solutions validées\n\nTranscription MP3\n\nMeta Quest 3\n\nCas d’usage de prompt\n\nsuper-mode-vocal-protocol — privé\n\nMon Notion\n\nIA\n\nAncienne Instructions\n\nInstructions IA (1)\n\nMémoire centrale IA\n\nRéussites chatgpt \n\nRésumé de conversation (1)\n\nSimulation vocale\n\nQuestions test Codex navigateur — Prompt prioritaire pour Codex\n\nARCHIVE V8 — remplacée par la V9 le 13/10/2026 — Instruction de démarrage V8 — ChatGPT pilote le PC, le téléphone et le Linux Grok\n\nRésumé simple\n\nAnalyse universelle\n\nARCHIVE V9 — remplacée par la V10 — Instruction de démarrage PC, téléphone et Linux Grok\n\nARCHIVE — Utilisation de Linux par ChatGPT — remplacée par la V10\n\nARCHIVE — Réparation du pont Grok (13 octobre 2026) — intégrée à la V10\n\nARCHIVE — Accès à la Mémoire Multi-Agents — intégré à la V10\n\nARCHIVE — Changer le compte Remote Desktop Commander — intégré à la V10\n\nMENTALIST AI — Original archivé (avant refonte du 14 octobre 2026)\n\nProjet de la Mémoire Multi-Agents\n\nProjet du mercredi 1er octobre 2026\n\nMoteur de capitalisation IA\n\nARCHIVE — 01 · Réalisations et procédures réutilisables (centralisées dans Acquis le 01/11/2026)\n\nCréation de page Web et app Web",
+      "liens": [
+        "centre"
+      ],
+      "retroliens": [
+        "l6"
+      ],
+      "autresLiens": 32,
+      "autresRetroliens": 1
+    }
+  ]
+}
